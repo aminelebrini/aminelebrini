@@ -26,8 +26,6 @@ Hi! I'm **Amine Lebrini** (`AL7`), a Full-Stack and AI Developer studying at **Y
 * 💻 **Full-Stack & Mobile:** Building web apps with Laravel, Vue.js, Nuxt, and Node.js, plus mobile apps with React Native and Expo.
 * 🤖 **AI & Data:** Working with Python, Scikit-Learn, TensorFlow/Keras, PyTorch, computer vision, and automated ETL pipelines.
 * 🐧 **Systems & Tooling:** Comfortable in Linux and containerized environments using Docker, Git, and relational/NoSQL databases.
-* 🚀 **Open to Opportunities:** Actively looking for a pre-hiring internship (*stage pré-embauche*), CDD, or CDI opportunity.
-
 <br clear="right"/>
 
 ---
@@ -36,9 +34,6 @@ Hi! I'm **Amine Lebrini** (`AL7`), a Full-Stack and AI Developer studying at **Y
 
 * **YouCode UM6P** — *Full-Stack & AI Development*
   * Full-stack software engineering, API design, database architecture, and applied AI/ML.
-* **Licence en Gestion**
-  * Foundation in management, organization, and business operations.
-
 ---
 
 ## 🎯 Specialities
