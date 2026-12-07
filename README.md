@@ -42,7 +42,7 @@ Hi! I'm **Amine Lebrini** (`AL7`), a Full-Stack and AI Developer studying at **Y
 | :--- | :--- |
 | **Full-Stack Development** | End-to-end web applications, REST APIs, authentication, and real-world workflows |
 | **Backend Engineering** | Laravel, Node.js, FastAPI, clean architecture, queues, and automated testing |
-| **Frontend & Mobile** | Responsive interfaces with Vue.js, Nuxt, Tailwind CSS, and React Native (Expo) |
+| **Frontend & Mobile** | Responsive interfaces with Vue.js, Nuxt, React.js, Tailwind CSS, and React Native (Expo) |
 | **AI & Data Pipelines** | Machine learning, deep learning, computer vision, ETL orchestration, and analytics |
 | **Databases & Infrastructure** | PostgreSQL, MySQL, MongoDB, Docker, Linux, and cloud workflows |
 
