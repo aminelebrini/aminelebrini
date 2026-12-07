@@ -52,7 +52,7 @@ Hi! I'm **Amine Lebrini** (`AL7`), a Full-Stack and AI Developer studying at **Y
 
 **Languages**
 <p>
-  <img src="https://skillicons.dev/icons?i=php,js,ts,python,java,cs,bash" />
+  <img src="https://skillicons.dev/icons?i=php,js,ts,python,c,bash" />
 </p>
 
 **Frontend & Mobile**
@@ -62,7 +62,7 @@ Hi! I'm **Amine Lebrini** (`AL7`), a Full-Stack and AI Developer studying at **Y
 
 **Backend & Databases**
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs,fastapi,postgres,mysql,mongodb,sqlite" />
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,fastapi,postgres,mysql,mongodb" />
 </p>
 
 **AI, Cloud & Dev Tools**
